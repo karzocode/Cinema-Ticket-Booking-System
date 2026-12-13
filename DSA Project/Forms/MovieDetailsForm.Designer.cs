@@ -42,14 +42,14 @@ namespace DSA_Project
             // picChooseSeats
             // 
             this.picChooseSeats.BackColor = System.Drawing.Color.Transparent;
+            this.picChooseSeats.Cursor = System.Windows.Forms.Cursors.Hand;
             this.picChooseSeats.Image = ((System.Drawing.Image)(resources.GetObject("picChooseSeats.Image")));
-            this.picChooseSeats.Location = new System.Drawing.Point(333, 365);
+            this.picChooseSeats.Location = new System.Drawing.Point(333, 356);
             this.picChooseSeats.Name = "picChooseSeats";
             this.picChooseSeats.Size = new System.Drawing.Size(205, 190);
             this.picChooseSeats.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picChooseSeats.TabIndex = 0;
             this.picChooseSeats.TabStop = false;
-            this.picChooseSeats.Cursor = System.Windows.Forms.Cursors.Hand;
             this.picChooseSeats.Click += new System.EventHandler(this.picChooseSeats_Click);
             // 
             // picBack
@@ -69,36 +69,48 @@ namespace DSA_Project
             // lblShowTime
             // 
             this.lblShowTime.AutoSize = true;
-            this.lblShowTime.Location = new System.Drawing.Point(778, 442);
+            this.lblShowTime.BackColor = System.Drawing.Color.Transparent;
+            this.lblShowTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F);
+            this.lblShowTime.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.lblShowTime.Location = new System.Drawing.Point(406, 321);
             this.lblShowTime.Name = "lblShowTime";
-            this.lblShowTime.Size = new System.Drawing.Size(44, 16);
+            this.lblShowTime.Size = new System.Drawing.Size(95, 36);
             this.lblShowTime.TabIndex = 4;
             this.lblShowTime.Text = "label2";
             // 
             // lblDescription
             // 
             this.lblDescription.AutoSize = true;
-            this.lblDescription.Location = new System.Drawing.Point(778, 307);
+            this.lblDescription.BackColor = System.Drawing.Color.Transparent;
+            this.lblDescription.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F);
+            this.lblDescription.ForeColor = System.Drawing.Color.White;
+            this.lblDescription.Location = new System.Drawing.Point(798, 176);
             this.lblDescription.Name = "lblDescription";
-            this.lblDescription.Size = new System.Drawing.Size(44, 16);
+            this.lblDescription.Size = new System.Drawing.Size(95, 36);
             this.lblDescription.TabIndex = 5;
             this.lblDescription.Text = "label3";
             // 
             // lblInfo
             // 
             this.lblInfo.AutoSize = true;
-            this.lblInfo.Location = new System.Drawing.Point(651, 237);
+            this.lblInfo.BackColor = System.Drawing.Color.Transparent;
+            this.lblInfo.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F);
+            this.lblInfo.ForeColor = System.Drawing.Color.White;
+            this.lblInfo.Location = new System.Drawing.Point(798, 321);
             this.lblInfo.Name = "lblInfo";
-            this.lblInfo.Size = new System.Drawing.Size(44, 16);
+            this.lblInfo.Size = new System.Drawing.Size(95, 36);
             this.lblInfo.TabIndex = 6;
             this.lblInfo.Text = "label4";
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(451, 179);
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F);
+            this.label1.ForeColor = System.Drawing.Color.Snow;
+            this.label1.Location = new System.Drawing.Point(406, 176);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(44, 16);
+            this.label1.Size = new System.Drawing.Size(95, 36);
             this.label1.TabIndex = 7;
             this.label1.Text = "label1";
             // 
@@ -108,7 +120,7 @@ namespace DSA_Project
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(1280, 720);
+            this.ClientSize = new System.Drawing.Size(1280, 705);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.lblInfo);
             this.Controls.Add(this.lblDescription);

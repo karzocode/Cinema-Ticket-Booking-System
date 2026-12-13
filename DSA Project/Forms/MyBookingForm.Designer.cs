@@ -84,7 +84,9 @@
             // lblMovieName
             // 
             this.lblMovieName.AutoSize = true;
+            this.lblMovieName.BackColor = System.Drawing.Color.Transparent;
             this.lblMovieName.Font = new System.Drawing.Font("Segoe UI", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMovieName.ForeColor = System.Drawing.SystemColors.Control;
             this.lblMovieName.Location = new System.Drawing.Point(415, 202);
             this.lblMovieName.Name = "lblMovieName";
             this.lblMovieName.Size = new System.Drawing.Size(91, 38);
@@ -94,7 +96,9 @@
             // lblShowTime
             // 
             this.lblShowTime.AutoSize = true;
+            this.lblShowTime.BackColor = System.Drawing.Color.Transparent;
             this.lblShowTime.Font = new System.Drawing.Font("Segoe UI", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblShowTime.ForeColor = System.Drawing.SystemColors.Control;
             this.lblShowTime.Location = new System.Drawing.Point(415, 283);
             this.lblShowTime.Name = "lblShowTime";
             this.lblShowTime.Size = new System.Drawing.Size(91, 38);
@@ -104,7 +108,9 @@
             // lblSeats
             // 
             this.lblSeats.AutoSize = true;
+            this.lblSeats.BackColor = System.Drawing.Color.Transparent;
             this.lblSeats.Font = new System.Drawing.Font("Segoe UI", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSeats.ForeColor = System.Drawing.SystemColors.Control;
             this.lblSeats.Location = new System.Drawing.Point(415, 378);
             this.lblSeats.Name = "lblSeats";
             this.lblSeats.Size = new System.Drawing.Size(91, 38);
@@ -114,7 +120,9 @@
             // lblTicketsCount
             // 
             this.lblTicketsCount.AutoSize = true;
+            this.lblTicketsCount.BackColor = System.Drawing.Color.Transparent;
             this.lblTicketsCount.Font = new System.Drawing.Font("Segoe UI", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTicketsCount.ForeColor = System.Drawing.SystemColors.Control;
             this.lblTicketsCount.Location = new System.Drawing.Point(841, 202);
             this.lblTicketsCount.Name = "lblTicketsCount";
             this.lblTicketsCount.Size = new System.Drawing.Size(91, 38);
@@ -124,7 +132,9 @@
             // lblTotalPrice
             // 
             this.lblTotalPrice.AutoSize = true;
+            this.lblTotalPrice.BackColor = System.Drawing.Color.Transparent;
             this.lblTotalPrice.Font = new System.Drawing.Font("Segoe UI", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTotalPrice.ForeColor = System.Drawing.SystemColors.Control;
             this.lblTotalPrice.Location = new System.Drawing.Point(841, 283);
             this.lblTotalPrice.Name = "lblTotalPrice";
             this.lblTotalPrice.Size = new System.Drawing.Size(91, 38);
