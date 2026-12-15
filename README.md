@@ -57,3 +57,14 @@ DSA Project/
 
 The application targets **.NET Framework 4.8** and Windows Forms; building or
 running it requires Windows desktop development tooling.
+
+## Team
+
+This project was developed by a team of six:
+
+- Mohamed Bakr
+- Mohamed Refaat
+- Mohamed Reda (SROR)
+- Mohab Shreif
+- Yousef Reda
+- Zeyad Mohamed
